@@ -21,3 +21,8 @@
 - 學生資料一律去識別化（只用座號 + 班級代號）
 - commit 訊息要寫清楚做了什麼 + 為什麼
 - 收工前說「收工」讓 Claude 同步三方
+
+## 常用連結
+- 找「Everybody Up 習作解答」（Workbook Answer Key）時，直接列出這個雲端硬碟資料夾連結：
+  https://drive.google.com/drive/folders/11ScH_hm1R1QNU5C0tRJqt3uX0LgGvwMt
+  （Everybody Up 2e 解答 → 習作解答；Starter、Level 1–6）
