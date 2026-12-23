@@ -30,3 +30,22 @@
 - 找「Everybody Up 課本解答」（Student Book Answer Key）時，直接列出這個資料夾連結：
   https://drive.google.com/drive/folders/11QRVFKol-5F3hWEnD94XGkVkBK8D_978
   （Everybody Up 2e 解答 → 課本解答）
+
+### Everybody Up 單元卷與考卷解答
+被問到「單元卷」時，列出單元卷與解答；版本不明就二版、三版都列。
+單元卷是空白考卷，答案是另外的檔案。
+
+三版（3e）單元卷資料夾（目前找到 Book 2、Book 3）：
+- Book 2：https://drive.google.com/drive/folders/1dvMy68GbyzU39O7nnN4WetQPn1ugB3wH
+- Book 3：https://drive.google.com/drive/folders/1fk66n0zI35s3jGq9ngUxSDfwXT8rFaFJ
+
+三版（3e）考卷解答 Tests Answer Key：
+- Book 1：https://drive.google.com/file/d/15PUwmq5ZDhbb1aQJS4heA_KufvlP87Tk/view
+- Book 2：https://drive.google.com/file/d/1U0QoSliIoqti347M3fQGxIOeqUhi5ZsR/view
+- Book 3：https://drive.google.com/file/d/1O4UeHs57j9Cm7_LafS3DEjfh-qOkCVqC/view
+- Book 4：https://drive.google.com/file/d/19Zb5Yq74JKaW6zwJMB1g8DHrJ1_WSN9W/view
+- Book 5：https://drive.google.com/file/d/1iXls_2APAmfxBE5wpe-8Y6KPO41gqqer/view
+- Book 6：https://drive.google.com/file/d/1iP-qTZrKIssmScfUpRySVdcWp230EJuh/view
+
+二版（2e）考卷解答資料夾（answer key，Level 1–6）：
+- https://drive.google.com/drive/folders/1_wbmpBmgNmmyFYd1exPfTfPFa8rYiS90
