@@ -23,6 +23,10 @@
 - 收工前說「收工」讓 Claude 同步三方
 
 ## 常用連結
+- 被問到 Everybody Up 解答時，列出對應的雲端硬碟資料夾連結（只問「解答」就兩個都列）
 - 找「Everybody Up 習作解答」（Workbook Answer Key）時，直接列出這個雲端硬碟資料夾連結：
   https://drive.google.com/drive/folders/11ScH_hm1R1QNU5C0tRJqt3uX0LgGvwMt
   （Everybody Up 2e 解答 → 習作解答；Starter、Level 1–6）
+- 找「Everybody Up 課本解答」（Student Book Answer Key）時，直接列出這個資料夾連結：
+  https://drive.google.com/drive/folders/11QRVFKol-5F3hWEnD94XGkVkBK8D_978
+  （Everybody Up 2e 解答 → 課本解答）
